@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Juan Torres Studio - Asesor de Imagen. Expertos en transformación y estilo personal.">
+    <title>Juan Torres Studio | Asesor de Imagen</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="./Media/logo.png" type="image/x-icon">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/Styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="./Media/logo.png" alt="Juan Torres Studio Logo">
+                <span>JUAN TORRES</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#precios">Servicios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#opiniones">Opiniones</a></li>
+                <li><a href="#agenda">Agenda</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-decoration"></div>
+        <canvas id="particles-canvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-logo-container">
+                <img src="./Media/logo.png" alt="Juan Torres Studio" class="hero-logo">
+            </div>
+            <h1 class="hero-title">JUAN TORRES</h1>
+            <p class="hero-subtitle">STUDIO</p>
+            <p class="hero-lemma">"Refleja tu mejor versión"</p>
+            <p class="hero-tagline">Asesor de Imagen - Transformación y Estilo Personal</p>
+            <a href="#agenda" class="btn-primary">Agendar Cita</a>
+        </div>
+    </section>
+
+    <!-- Servicios/Precios -->
+    <section id="precios" class="pricing-section">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-icon">👔</div>
+                    <h3>Asesoría de Imagen</h3>
+                    <div class="price">$95.000</div>
+                    <p class="service-desc">Evaluación completa de tu imagen personal y profesional</p>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-icon">🎨</div>
+                    <h3>Colorimetría</h3>
+                    <div class="price">$180.000</div>
+                    <p class="service-desc">Descubre los colores que mejor te favorecen</p>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-icon">👗</div>
+                    <h3>Personal Shopping</h3>
+                    <div class="price">$120.000</div>
+                    <p class="service-desc">Acompañamiento en compras para renovar tu estilo</p>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-icon">💼</div>
+                    <h3>Imagen Corporativa</h3>
+                    <div class="price">$75.000</div>
+                    <p class="service-desc">Proyecta profesionalismo en tu entorno laboral</p>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-icon"></div>
+                    <h3>Estilismo</h3>
+                    <div class="price">$85.000</div>
+                    <p class="service-desc">Asesoría para eventos especiales y ocasiones únicas</p>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-icon">✨</div>
+                    <h3>Makeover Completo</h3>
+                    <div class="price">$110.000</div>
+                    <p class="service-desc">Transformación total de tu imagen personal</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Galería</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="./Media/muestra1.png" alt="Trabajo 1" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Ver más</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./Media/muestra2.png" alt="Trabajo 2" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Ver más</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./Media/muestra3.png" alt="Trabajo 3" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Ver más</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opiniones -->
+    <section id="opiniones" class="reviews-section">
+        <div class="container">
+            <h2 class="section-title">Opiniones</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Excelentes profesionales, asesoría y excelentes técnicas de coloración. La atención y el talento de sos colaboradores es lo mejor. 100% recomendado"</p>
+                    <p class="reviewer-name">Andrea Garcia - google maps</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Juan y su equipo son excelentes profesionales y hacen su trabajo con mucho amor. 10/10"</p>
+                    <p class="reviewer-name">Olga Lopez - google maps</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Excelente experiencia, muy profesionales muy buen trato me encantó el resultado final"</p>
+                    <p class="reviewer-name">Laura del pino - google maps</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agenda -->
+    <section id="agenda" class="agenda-section">
+        <div class="container">
+            <h2 class="section-title">Agenda tu Cita</h2>
+            <p class="agenda-subtitle">Reserva tu turno de manera rápida y sencilla. Elige el día y hora que mejor te convenga.</p>
+            <div class="calendly-cta">
+                <p class="calendly-description">Reserva tu turno de manera rápida y sencilla. Elige el día y hora que mejor te convenga.</p>
+                <a href="#" class="btn-primary" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/suarezdeviajuansebastian/reserva-tu-turno-puissante-beauty-salon'});return false;">
+                    📅 Agendar Cita Ahora
+                </a>
+            </div>
+        </div>
+        <!-- Calendly link script -->
+        <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+        <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="./Media/logo.png" alt="Juan Torres Studio Logo">
+                    <h3>JUAN TORRES</h3>
+                    <p>STUDIO</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/juantorresstudio/" target="_blank" rel="noopener noreferrer" class="social-btn instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        Instagram
+                    </a>
+                    <a href="https://wa.me/573112449578" target="_blank" rel="noopener noreferrer" class="social-btn whatsapp">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        WhatsApp
+                    </a>
+                </div>
+                <div class="footer-info">
+                    <p>📍 Edificio Parque, Cra. 11a #93 94 Ofi 207, Bogotá</p>
+                    <p>📱 3112449578</p>
+                    <p>✉️ contacto@juantorresstudio.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Juan Torres Studio. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="./js/script.js"></script>
+</body>
+</html>
